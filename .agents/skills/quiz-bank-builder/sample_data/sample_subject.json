@@ -1,0 +1,179 @@
+{
+  "id": "sample-cs",
+  "glyph": "示",
+  "name": "计算机基础（示例）",
+  "subtitle": "脱敏示例 · 3 章 · 导入体验包",
+  "range": "示例课程大纲 · 第 1–3 章",
+  "target": 60,
+  "hero": {
+    "title": "示例题库：体验刷题、闪卡与模考全流程",
+    "desc": "这是一份完全脱敏的最小可运行示例题库，包含 3 章 12 道客观题、3 道主观题与 6 张闪卡。"
+  },
+  "exam": {
+    "mc": 4,
+    "tf": 4,
+    "term": 1,
+    "calc": 1,
+    "short": 1,
+    "points": { "mc": 5, "tf": 5, "term": 15, "calc": 30, "short": 15 },
+    "seconds": 1800
+  },
+  "chapters": [
+    { "ch": 1, "name": "计算机系统与数据表示", "short": "第1章 系统基础" },
+    { "ch": 2, "name": "数据结构与算法基础", "short": "第2章 算法基础" },
+    { "ch": 3, "name": "计算机网络与安全常识", "short": "第3章 网络基础" }
+  ],
+  "weights": { "1": 1, "2": 1, "3": 1 },
+  "plan": [
+    {
+      "day": 1,
+      "title": "第 1 章：系统与数据表示",
+      "chapters": [1],
+      "tasks": [
+        "分章练习：第 1 章 4 题",
+        "闪卡过一遍第 1 章核心名词"
+      ]
+    },
+    {
+      "day": 2,
+      "title": "第 2 章：数据结构与复杂度",
+      "chapters": [2],
+      "tasks": [
+        "分章练习：第 2 章 4 题",
+        "手算一次二分查找最坏比较次数"
+      ]
+    },
+    {
+      "day": 3,
+      "title": "第 3 章 + 模拟考检验",
+      "chapters": [1, 2, 3],
+      "tasks": [
+        "完成 1 次全真模拟考并对照得分点自评",
+        "清空错题本中的错题"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "sc1-001", "ch": 1, "type": "mc",
+      "stem": "在计算机内部，1 个字节（Byte）等于（　）位（bit）。",
+      "options": ["4", "8", "16", "32"],
+      "answer": 1,
+      "explain": "现代通用计算机中 1 Byte = 8 bit，可表示 2^8 = 256 种不同状态。",
+      "tag": "存储单位换算", "level": 1, "source": "示例大纲", "outlineCh": "第1章·系统基础", "status": "priority"
+    },
+    {
+      "id": "sc1-002", "ch": 1, "type": "mc",
+      "stem": "无符号二进制数 1011_2 对应的十进制数是（　）。",
+      "options": ["9", "10", "11", "13"],
+      "answer": 2,
+      "explain": "按权展开：1×2^3 + 0×2^2 + 1×2^1 + 1×2^0 = 8 + 0 + 2 + 1 = 11。",
+      "tag": "进制转换", "level": 1, "source": "示例大纲", "outlineCh": "第1章·系统基础", "status": "priority"
+    },
+    {
+      "id": "sc1-003", "ch": 1, "type": "tf",
+      "stem": "RAM（随机存取存储器）在断电后通常会丢失其中保存的数据。",
+      "answer": true,
+      "explain": "RAM 属于易失性存储器，断电后内容丢失；ROM 与固态硬盘属于非易失性存储。",
+      "tag": "存储器分类", "level": 1, "source": "示例大纲", "outlineCh": "第1章·系统基础", "status": "active"
+    },
+    {
+      "id": "sc1-004", "ch": 1, "type": "tf",
+      "stem": "CPU 中的运算器（ALU）只负责执行算术加减法，不负责逻辑运算。",
+      "answer": false,
+      "explain": "ALU（算术逻辑单元）同时负责算术运算与按位逻辑运算（与、或、非、异或等）。",
+      "tag": "CPU组成", "level": 1, "source": "示例大纲", "outlineCh": "第1章·系统基础", "status": "active"
+    },
+    {
+      "id": "sc2-001", "ch": 2, "type": "mc",
+      "stem": "栈（Stack）这种数据结构遵循的存取原则是（　）。",
+      "options": ["先进先出（FIFO）", "后进先出（LIFO）", "随机存取", "按优先级出队"],
+      "answer": 1,
+      "explain": "栈只允许在栈顶进行压入与弹出操作，符合后进先出（LIFO）；队列才是先进先出（FIFO）。",
+      "tag": "栈与队列", "level": 1, "source": "示例大纲", "outlineCh": "第2章·算法基础", "status": "priority"
+    },
+    {
+      "id": "sc2-002", "ch": 2, "type": "mc",
+      "stem": "对长度为 n 的有序数组执行二分查找，其最坏时间复杂度为（　）。",
+      "options": ["O(1)", "O(log_2 n)", "O(n)", "O(n^2)"],
+      "answer": 1,
+      "explain": "二分查找每次将搜索区间缩小一半，最多比较 ⌊log_2 n⌋ + 1 次，时间复杂度为 O(log_2 n)。",
+      "tag": "时间复杂度", "level": 1, "source": "示例大纲", "outlineCh": "第2章·算法基础", "status": "priority"
+    },
+    {
+      "id": "sc2-003", "ch": 2, "type": "tf",
+      "stem": "单链表支持在 O(1) 时间内通过下标直接随机访问任意第 k 个元素。",
+      "answer": false,
+      "explain": "单链表必须从头结点顺着指针逐个遍历，按位置访问的时间复杂度为 O(n)；数组才支持 O(1) 随机访问。",
+      "tag": "链表特性", "level": 1, "source": "示例大纲", "outlineCh": "第2章·算法基础", "status": "active"
+    },
+    {
+      "id": "sc2-004", "ch": 2, "type": "tf",
+      "stem": "归并排序的平均时间复杂度与最坏时间复杂度均为 O(n log n)。",
+      "answer": true,
+      "explain": "归并排序采用分治策略，无论输入序列是否有序，划分与归并总代价均为 O(n log n)。",
+      "tag": "排序算法", "level": 2, "source": "示例大纲", "outlineCh": "第2章·算法基础", "status": "active"
+    },
+    {
+      "id": "sc3-001", "ch": 3, "type": "mc",
+      "stem": "在 TCP/IP 协议族中，提供面向连接、可靠字节流传输的传输层协议是（　）。",
+      "options": ["UDP", "IP", "TCP", "ARP"],
+      "answer": 2,
+      "explain": "TCP 通过三次握手建立连接，并提供确认重传、流量控制与拥塞控制；UDP 为无连接不可靠传输。",
+      "tag": "TCP与UDP", "level": 1, "source": "示例大纲", "outlineCh": "第3章·网络基础", "status": "priority"
+    },
+    {
+      "id": "sc3-002", "ch": 3, "type": "mc",
+      "stem": "HTTPS 协议默认使用的端口号是（　）。",
+      "options": ["22", "80", "443", "8080"],
+      "answer": 2,
+      "explain": "HTTP 默认端口为 80，HTTPS（HTTP over TLS）默认端口为 443，SSH 默认端口为 22。",
+      "tag": "常见端口", "level": 1, "source": "示例大纲", "outlineCh": "第3章·网络基础", "status": "priority"
+    },
+    {
+      "id": "sc3-003", "ch": 3, "type": "tf",
+      "stem": "DNS（域名系统）的核心作用是将人类可读的域名解析为对应的 IP 地址。",
+      "answer": true,
+      "explain": "DNS 负责域名与 IP 地址之间的映射解析，是访问互联网服务的基础设施。",
+      "tag": "DNS解析", "level": 1, "source": "示例大纲", "outlineCh": "第3章·网络基础", "status": "active"
+    },
+    {
+      "id": "sc3-004", "ch": 3, "type": "tf",
+      "stem": "HTTP 状态码 404 表示服务器内部发生未知崩溃错误。",
+      "answer": false,
+      "explain": "404 表示客户端请求的资源未找到（Not Found）；500 才表示服务器内部错误（Internal Server Error）。",
+      "tag": "HTTP状态码", "level": 1, "source": "示例大纲", "outlineCh": "第3章·网络基础", "status": "active"
+    }
+  ],
+  "subjectives": [
+    {
+      "id": "ss1-001", "ch": 1, "type": "term", "max": 15,
+      "stem": "名词解释：高速缓存（Cache）",
+      "model": "高速缓存是位于 CPU 与主存之间的高速小容量存储器，用于存放 CPU 近期频繁访问的指令与数据，利用程序的局部性原理缩小 CPU 与主存之间的速度差距。",
+      "points": ["位置与特点：位于 CPU 与主存之间，速度高、容量小（8分）", "作用与原理：基于局部性原理缓解速度不匹配（7分）"],
+      "tag": "高速缓存", "level": 1, "source": "示例大纲", "outlineCh": "第1章·系统基础", "status": "priority"
+    },
+    {
+      "id": "ss2-001", "ch": 2, "type": "calc", "max": 30,
+      "stem": "已知某有序数组包含 1024 个互不相同的整数，求使用二分查找在该数组中查找目标值时，最坏情况下最多需要比较多少次？请写出推导过程。",
+      "model": "设数组长度为 n = 1024 = 2^{10}。每次比较最多将待查区间缩小一半，最坏比较次数为 ⌊log_2 n⌋ + 1 = 10 + 1 = 11 次。",
+      "points": ["写出二分查找最坏比较次数公式 ⌊log_2 n⌋ + 1（10分）", "代入 n = 1024 = 2^{10} 计算 log_2(1024) = 10（10分）", "得出最终结果 11 次（10分）"],
+      "tag": "二分查找计算", "level": 2, "source": "示例大纲", "outlineCh": "第2章·算法基础", "status": "priority"
+    },
+    {
+      "id": "ss3-001", "ch": 3, "type": "short", "max": 15,
+      "stem": "简述 TCP 与 UDP 的主要区别，并各举一个典型应用场景。",
+      "model": "1. 连接性：TCP 面向连接（需三次握手），UDP 无连接；2. 可靠性：TCP 通过确认重传、流量控制与拥塞控制保证可靠有序传输，UDP 尽最大努力交付、不保证不丢包；3. 开销与实时性：TCP 首部与控制开销较大，UDP 首部仅 8 字节、延迟低。应用：TCP 适用于网页浏览（HTTP/HTTPS）、文件传输；UDP 适用于实时音视频通话、DNS 查询。",
+      "points": ["面向连接 vs 无连接（4分）", "可靠传输机制 vs 尽力交付（4分）", "开销与实时性对比（3分）", "各举 1 个合理应用场景（4分）"],
+      "tag": "TCP与UDP对比", "level": 1, "source": "示例大纲", "outlineCh": "第3章·网络基础", "status": "priority"
+    }
+  ],
+  "cards": [
+    { "id": "sc-c1", "ch": 1, "front": "冯·诺依曼体系结构", "back": "由运算器、控制器、存储器、输入设备和输出设备五大部件组成，核心思想是“存储程序”与“程序控制”。" },
+    { "id": "sc-c2", "ch": 1, "front": "局部性原理", "back": "程序访问存储器时呈现时间局部性（刚访问的很快再访问）和空间局部性（相邻地址很快被访问），是 Cache 有效的理论基础。" },
+    { "id": "sc-c3", "ch": 2, "front": "时间复杂度 O(f(n))", "back": "衡量算法执行时间随输入规模 n 增长的渐进上界，通常忽略常数系数与低阶项。" },
+    { "id": "sc-c4", "ch": 2, "front": "哈希表（Hash Table）", "back": "通过哈希函数将键映射到数组下标的数据结构，在冲突较少时平均查找与插入时间复杂度为 O(1)。" },
+    { "id": "sc-c5", "ch": 3, "front": "TCP 三次握手", "back": "客户端发送 SYN → 服务端回复 SYN+ACK → 客户端发送 ACK，用于同步双方初始序列号并确认双向通信能力。" },
+    { "id": "sc-c6", "ch": 3, "front": "HTTPS", "back": "在 HTTP 与 TCP 之间加入 TLS/SSL 加密层，提供数据加密、身份认证与完整性校验。" }
+  ]
+}
